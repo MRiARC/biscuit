@@ -1,4 +1,4 @@
-# Biscuit: Open-Source Decision Intelligence & Knowledge Recovery
+# Biscuit: a guardrail for open-source projects
 **Team:** Chole Bhature (`@mriarc-08`, `@daksheshsharma2409`, `@utksh1`)  
 **Problem Statement:** Problem 06 — Open Source Decision Intelligence and Knowledge Recovery  
 **Document Purpose:** Complete technical alignment and system concept for the team.
