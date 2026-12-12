@@ -1,6 +1,6 @@
 # Living Decision Intelligence and Switch Integration Specification (Day 1+)
 
-**Project:** Biscuit — Open Source Decision Intelligence and Knowledge Recovery  
+**Project:** Biscuit, a guardrail for open-source projects  
 **Team:** Chole Bhature (`@mriarc-08`, `@daksheshsharma2409`, `@utksh1`)  
 **Scope:** Day 1+ Real-Time Deliberation, CNCF Slack/Discord Live Interception, Switch MCP Architecture, Human-in-the-Loop (HITL) Governance Cards, and Proactive PR Routing.  
 **Specification Level:** Implementation Contract (Consolidated Pillar 2 Design).
