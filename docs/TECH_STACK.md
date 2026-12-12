@@ -1,6 +1,6 @@
 # Biscuit: Technology Stack Specification
 
-**Project:** Biscuit — Open Source Decision Intelligence and Knowledge Recovery  
+**Project:** Biscuit, a guardrail for open-source projects  
 **Team:** Chole Bhature (`@mriarc-08`, `@daksheshsharma2409`, `@utksh1`)  
 **Track:** Problem 06 — Open Source Decision Intelligence and Knowledge Recovery  
 **Document Level:** Authoritative Master Tech Stack Specification  
@@ -197,7 +197,7 @@ Full-Stack Memory Profile (Peak Execution Budget):
 [project]
 name = "biscuit-intel"
 version = "0.1.0"
-description = "Open Source Decision Intelligence and Knowledge Recovery"
+description = "A guardrail for open-source projects: it keeps a record of what the project decided against, and says so when a pull request brings it back."
 readme = "README.md"
 requires-python = ">=3.11"
 
