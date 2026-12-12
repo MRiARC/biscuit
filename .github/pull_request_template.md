@@ -2,7 +2,7 @@
 <!-- A clear, concise explanation of the changes introduced in this pull request. -->
 
 ## Problem Statement Addressed
-- **Problem ID:** Problem 06 (Open Source Decision Intelligence and Knowledge Recovery)
+- **Problem ID:** Problem 06
 - **Scope / Module:** 
 
 ## AI Models Used
