@@ -1,6 +1,6 @@
 # Code Grounding, AST Symbol Anchors, and Warning Authorization
 
-**Project:** Biscuit — Open Source Decision Intelligence and Knowledge Recovery  
+**Project:** Biscuit, a guardrail for open-source projects  
 **Team:** Chole Bhature (`@mriarc-08`, `@daksheshsharma2409`, `@utksh1`)  
 **Scope:** Alternative-Specific Code Anchoring, AST Parsing, Forward Commit-DAG Lineage Traversal, and Warning Authorization Guardrails.  
 **Specification Level:** Implementation Contract (Consolidated with Issue #5 and PR #7 review requirements).
