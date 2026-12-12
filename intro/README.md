@@ -1,6 +1,6 @@
 # Biscuit — Product Introduction
 
-A standalone Next.js App Router experience introducing Biscuit, the open-source decision intelligence and knowledge recovery project.
+A standalone Next.js App Router experience introducing Biscuit, the guardrail for open-source projects.
 
 ## Requirements
 

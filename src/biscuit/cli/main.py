@@ -128,7 +128,7 @@ def _export_madr_from_store(db_url: str, output: Path) -> int:
 
 
 if typer is not None:
-    app = typer.Typer(help="Live decision intelligence compass and PR guardrail for Switch.")
+    app = typer.Typer(help="Decision guardrail for open-source projects.")
     decisions_app = typer.Typer(help="List and import human-reviewed local decisions.")
     app.add_typer(decisions_app, name="decisions")
 

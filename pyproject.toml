@@ -5,8 +5,8 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "biscuit-intel"
 version = "0.1.0"
-description = "Open Source Decision Intelligence and Knowledge Recovery"
-readme = "HACKATHON.md"
+description = "A guardrail for open-source projects: it keeps a record of what the project decided against, and says so when a pull request brings it back."
+readme = "README.md"
 authors = [
     { name = "Chole Bhature" }
 ]

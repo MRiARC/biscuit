@@ -179,7 +179,7 @@ export default function HomePage() {
         <div className="hero-grid" aria-hidden="true" />
         <div className="hero-inner">
           <div className="hero-copy">
-            <SectionLabel>OPEN-SOURCE DECISION INTELLIGENCE</SectionLabel>
+            <SectionLabel>A GUARDRAIL FOR OPEN-SOURCE PROJECTS</SectionLabel>
             <h1>Software remembers the code.<br /><em>Biscuit remembers why.</em></h1>
             <p className="hero-lede">
               Engineering decisions are buried in years of discussions. Biscuit turns that scattered

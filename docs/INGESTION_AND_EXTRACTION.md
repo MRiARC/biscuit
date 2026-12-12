@@ -1,6 +1,6 @@
 # Ingestion and Extraction Engine Specification
 
-**Project:** Biscuit — Open Source Decision Intelligence and Knowledge Recovery  
+**Project:** Biscuit, a guardrail for open-source projects  
 **Team:** Chole Bhature (`@mriarc-08`, `@daksheshsharma2409`, `@utksh1`)  
 **Scope:** Universal Ingestion, Versioned Source Provenance, Typed Deliberation Graph, Architectural Gating, 4-Pass Argument Mining, and Proposal-Occurrence Tracking.  
 **Specification Level:** Implementation Contract (Consolidated with Issue #5 and PR #7 review requirements).

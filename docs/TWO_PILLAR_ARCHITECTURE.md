@@ -1,7 +1,7 @@
 # Biscuit: The Two-Way Architecture Specification
 ## Unified Architecture Blueprint: Historical Knowledge Recovery (The Past) & Living Decision Intelligence (Day 1+)
 
-**Project:** Biscuit — Open Source Decision Intelligence and Knowledge Recovery  
+**Project:** Biscuit, a guardrail for open-source projects  
 **Team:** Chole Bhature (`@mriarc-08`, `@daksheshsharma2409`, `@utksh1`)  
 **Track:** Problem 06 — Open Source Decision Intelligence and Knowledge Recovery  
 **Document Level:** Authoritative Master Architecture Specification  

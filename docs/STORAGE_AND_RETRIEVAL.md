@@ -1,6 +1,6 @@
 # Storage, Database Schema, and Retrieval Architecture
 
-**Project:** Biscuit — Open Source Decision Intelligence and Knowledge Recovery  
+**Project:** Biscuit, a guardrail for open-source projects  
 **Team:** Chole Bhature (`@mriarc-08`, `@daksheshsharma2409`, `@utksh1`)  
 **Scope:** Canonical Data Contracts, Immutable Evidence Provenance, Decision Lifecycle & Argument Separation, AST Code Anchoring, and Retrieval Guardrails.  
 **Specification Level:** Implementation Contract (Consolidated with Issue #5 and PR #7 review requirements).
