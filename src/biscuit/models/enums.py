@@ -1,4 +1,4 @@
-"""Canonical enumeration types for Biscuit decision intelligence."""
+"""Canonical enumeration types for Biscuit."""
 
 from enum import Enum
 
