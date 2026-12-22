@@ -1,17 +1,20 @@
-import Link from "next/link";
+import { TopBar } from "@/components/top-bar";
 
 export default function NotFound() {
   return (
-    <main className="not-found-page">
-      <div className="not-found-card">
-        <span className="not-found-code">404 / LOST IN THE THREAD</span>
-        <h1>This page went<br /><em>off the record.</em></h1>
-        <p>The page you&apos;re looking for isn&apos;t here. The project memory is still intact.</p>
-        <Link className="button button--red" href="/">
-          Back to Biscuit <span aria-hidden="true">↗</span>
-        </Link>
-        <span className="not-found-mark" aria-hidden="true">B.</span>
-      </div>
+    <main className="page">
+      <TopBar />
+      <section className="notice">
+        <p className="label">
+          <i />
+          404 · not on the record
+        </p>
+        <h1 className="notice__title">This page is not on the record.</h1>
+        <p className="notice__body">
+          Nothing was decided here. <a className="link" href="/">Back to Biscuit</a> — the decision
+          memory is intact.
+        </p>
+      </section>
     </main>
   );
 }

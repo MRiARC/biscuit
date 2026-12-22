@@ -1,10 +1,11 @@
 import type { Metadata, Viewport } from "next";
+import { mono, sans } from "./fonts";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Biscuit — Give Open Source a Memory",
+  title: "Biscuit — decisions a codebase already made",
   description:
-    "Biscuit recovers the reasoning behind open-source engineering decisions and helps teams carry that knowledge forward.",
+    "Biscuit keeps the decisions a codebase already made and reads every new pull request against them. Four invariants, one audit row, silence by default.",
   applicationName: "Biscuit",
   keywords: [
     "open source",
@@ -14,16 +15,16 @@ export const metadata: Metadata = {
     "developer tools",
   ],
   openGraph: {
-    title: "Biscuit — Give Open Source a Memory",
+    title: "Biscuit — decisions a codebase already made",
     description:
-      "Not just what was decided. Why it was decided. A provenance-first memory for open-source engineering.",
+      "The code survives. The reason usually does not. A provenance-first memory for open-source engineering.",
     type: "website",
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#11110f",
-  colorScheme: "dark",
+  themeColor: "#ffffff",
+  colorScheme: "light",
 };
 
 export default function RootLayout({
@@ -32,8 +33,16 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
-      <body>{children}</body>
+    <html lang="en" className={`${sans.variable} ${mono.variable}`}>
+      <body>
+        {/* Set before the first paint so the band never shows the finished run and
+            then rewinds into it. With JavaScript off this never runs, and the
+            server-rendered finished state is what a visitor sees. */}
+        <script
+          dangerouslySetInnerHTML={{ __html: "document.documentElement.dataset.js='1';" }}
+        />
+        {children}
+      </body>
     </html>
   );
 }
